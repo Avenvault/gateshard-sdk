@@ -1,0 +1,17 @@
+{
+  "name": "gateshard-examples/hello-banner",
+  "description": "Example Gateshard plugin",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.4"
+  },
+  "require-dev": {
+    "gateshard/sdk": "^1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "GateshardExamples\\HelloBanner\\": "src/"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "gateshard/sdk",
+  "description": "Official Plugin & Theme Development Stubs for Gateshard",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Gateshard\\SDK\\": "src/"
+    }
+  }
+}

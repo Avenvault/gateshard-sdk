@@ -1,0 +1,23 @@
+{
+  "id": "hello-banner",
+  "name": "Hello Top Banner",
+  "description": "Reference plugin demonstrating Gateshard SDK hooks, filters, custom routes, and Latte templates.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "Gateshard Team",
+    "email": "devs@avenvault.com",
+    "url": "https://github.com/avenvault",
+    "role": "Maintainer"
+  },
+  "support": {
+    "email": "support@avenvault.com",
+    "issues": "https://github.com/avenvault/gateshard-sdk/issues",
+    "docs": "https://docs.avenvault.com/",
+    "discord": "https://discord.gg/",
+    "url": "https://community.avenvault.com"
+  },
+  "namespace": "GateshardExamples\\HelloBanner\\",
+  "entrypoint": "GateshardExamples\\HelloBanner\\HelloBannerPlugin",
+  "enabled": true
+}
